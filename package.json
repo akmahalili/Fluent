@@ -1,0 +1,12 @@
+{
+  "name": "fluent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fluent: grammar checker, academic phrasing and translation for Bahasa Melayu and English, with a free AI gateway on Vercel",
+  "scripts": {
+    "start": "node dev-server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check api/[route].js && node --check lib/ai.js && node --check lib/keepalive.js && node --check handlers/status.js && node --check handlers/check.js && node --check handlers/phrase.js && node --check handlers/translate.js && node --check handlers/feedback.js && node --check public/core.js && node --check public/prompts.js && node --check public/app.js"
+  },
+  "engines": { "node": ">=20" }
+}

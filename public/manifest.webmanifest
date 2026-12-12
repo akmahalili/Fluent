@@ -1,0 +1,10 @@
+{
+  "name": "Fluent: grammar, academic phrasing and translation",
+  "short_name": "Fluent",
+  "description": "Grammar checker, academic phrasing and translation for Bahasa Melayu and English.",
+  "start_url": "/#check",
+  "display": "standalone",
+  "background_color": "#F0FDFA",
+  "theme_color": "#0F766E",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
